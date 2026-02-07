@@ -10,4 +10,5 @@ export default defineConfig({
       '@': resolve(__dirname, 'src'), // This sets up the alias
     },
   },
+  assetsInclude: ['**/*.JPG', '**/*.jpg', '**/*.jpeg', '**/*.png', '**/*.gif', '**/*.svg'],
 });
