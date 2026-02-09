@@ -1,0 +1,14 @@
+To add the pop sound effect:
+
+1. Download a free pop sound from:
+   - https://pixabay.com/sound-effects/search/pop/
+   - https://freesound.org/search/?q=pop
+   - https://mixkit.co/free-sound-effects/pop/
+
+2. Rename the file to: pop.mp3
+
+3. Place it in: portfolio2/public/pop.mp3
+
+Recommended: Short, subtle "pop" or "bubble" sound (< 1 second)
+
+The component will work without the sound, it just won't play audio on click.
