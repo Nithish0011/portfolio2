@@ -49,7 +49,7 @@ const calculateExperience = (startDate) => {
 
 const Experience = () => {
   // Your career start date (when you started your first job)
-  const careerStartDate = "2025-02-01"; // Change to your actual start date (YYYY-MM-DD)
+  const careerStartDate = "2025-02-01"; 
   
   // Hanging animation logic
   const rotation = useMotionValue(0);
@@ -90,7 +90,7 @@ const Experience = () => {
     },
     {
       role: "Intern",
-      company: "BlueStocks",
+      company: "BlueStocks Fintech",
       period: "2 Months",
       isCurrent: false,
     },
